@@ -1,4 +1,4 @@
-import{F as T,I as M,b as g,c as u,i as m,j as h,k as v,l as y,m as p,n as b,o as x,y as w}from"./part-4PD5HBSA.js";import"./part-5LNUE6YX.js";var F=`
+import{F as T,I as M,b as g,c as u,i as m,j as h,k as v,l as y,m as p,n as b,o as x,y as w}from"./part-4PD5HBSA.js";import"./part-VJ3TXOIF.js";var F=`
 attribute float cavity;
 varying vec3 n;
 varying vec3 p;
